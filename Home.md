@@ -6,7 +6,7 @@ When I was first using symvars, I went to the internet and to the library to loo
 
 But the converse is also true: non-resolving values are fine, and should cause no harm to the OS.  Some utilities exist to 'clean up' non-resolving symlinks -- these would probably kill my symvar scheme, so I don't invoke them.
 
-So the basic idea is to treat a symvar, a symbolic link, as an accessible place to put values.  These are pretty much directly relatable to regular scalar values in most computer languages, since they have two parts: a name and a value.
+So the basic idea is to treat a symvar, a symbolic link, as an accessible place to put values.  These are pretty much directly relatable to regular scalar variables in most computer languages, since they have two parts: a name and a value.
 
 While any value should be OK to use in such a scheme, I've adopted a convention that the value begins with '=' for any symvar that is to be valid.  This '=' sigil will be removed from the symvar value when queried, and will be added to the value when the symvar is set.
 
