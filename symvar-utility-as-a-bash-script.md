@@ -1,5 +1,6 @@
 Here is my basic symvar utility as bash script:
 
+~~~
   #!/usr/bin/env bash
 
   error() { printf "%s\n" "$*"; exit 1; }
@@ -27,3 +28,5 @@ Here is my basic symvar utility as bash script:
   test "${value:0:1}" = '=' || error "symlink $name is not a symvar"
 
   printf "%s\n" "${value#=}"
+
+~~~
